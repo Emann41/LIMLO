@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Limlo - Password Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>Limlo</h1>
+    <p class="subtitle">Emann's secure password maker</p>
+
+    <!-- The new password appears here -->
+    <div class="result">
+      <output id="password">Click Generate</output>
+      <button id="copy" type="button" title="Copy password">📋 Copy</button>
+    </div>
+    <p id="message" aria-live="polite"></p>
+
+    <!-- Strength meter -->
+    <div class="meter"><div id="bar"></div></div>
+    <p id="strength">Strength: -</p>
+
+    <!-- Length slider -->
+    <label for="length">Length: <strong id="lengthValue">16</strong></label>
+    <input type="range" id="length" min="1" max="100" value="16">
+
+    <!-- Character types -->
+    <label class="option"><input type="checkbox" id="upper" checked> Uppercase letters (A-Z)</label>
+    <label class="option"><input type="checkbox" id="lower" checked> Lowercase letters (a-z)</label>
+    <label class="option"><input type="checkbox" id="numbers" checked> Numbers (0-9)</label>
+    <label class="option"><input type="checkbox" id="symbols" checked> Symbols (!@#$)</label>
+
+    <button id="generate" type="button">Generate</button>
+    <p class="privacy">Passwords are created on your device. They are never saved or shared.</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

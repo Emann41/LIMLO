@@ -1,0 +1,70 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  font-family: system-ui, sans-serif;
+  background: #0f172a;
+  color: #0f172a;
+}
+
+.card {
+  width: 100%;
+  max-width: 420px;
+  background: white;
+  border-radius: 16px;
+  padding: 24px;
+}
+
+h1 { margin: 0; }
+.subtitle { margin-top: 4px; color: #475569; }
+
+.result {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  background: #f1f5f9;
+  border-radius: 8px;
+  padding: 12px;
+}
+
+#password {
+  flex: 1;
+  min-width: 0;
+  font-family: monospace;
+  font-size: 1.1rem;
+  overflow-wrap: anywhere;
+}
+
+#message { min-height: 1.2em; margin: 4px 0; color: #15803d; }
+
+.meter { height: 8px; background: #e2e8f0; border-radius: 4px; }
+#bar { height: 100%; width: 0; border-radius: 4px; transition: width 0.2s; }
+
+input[type="range"] { width: 100%; margin: 8px 0 16px; }
+.option { display: block; padding: 6px 0; }
+
+button { cursor: pointer; border: 0; border-radius: 8px; padding: 10px 14px; }
+
+#generate {
+  width: 100%;
+  margin-top: 12px;
+  background:  #15803d;
+  color: white;
+  font-size: 1rem;
+}
+
+.privacy { font-size: 0.8rem; color: #64748b; text-align: center; }
+/* Tighter spacing on short screens */
+@media (max-height: 750px) {
+  body { padding: 8px; }
+  .card { padding: 16px 24px; }
+  .option { padding: 3px 0; }
+  input[type="range"] { margin-bottom: 8px; }
+  #generate { margin-top: 6px; }
+  .privacy { margin-bottom: 0; }
+}
