@@ -61,6 +61,10 @@ button { cursor: pointer; border: 0; border-radius: 8px; padding: 10px 14px; }
 .privacy { font-size: 0.8rem; color: #64748b; text-align: center; }
 /* Tighter spacing on short screens */
 @media (max-height: 750px) {
+    img { width: 40px; height: 40px; }
+  h1 { font-size: 1.6rem; }
+  .subtitle { margin: 2px 0 8px; }
+  #strength { margin: 8px 0; }
   body { padding: 8px; }
   .card { padding: 16px 24px; }
   .option { padding: 3px 0; }
