@@ -2,7 +2,7 @@
 
 A free password generator that creates strong, random passwords on your device.
 
-**Try it:** https://emann41.github.io/LIMLO/
+**Try it:** https://mylimlo.netlify.app/
 
 ## Features
 - Choose a length from 1 to 100

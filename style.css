@@ -71,4 +71,13 @@ button { cursor: pointer; border: 0; border-radius: 8px; padding: 10px 14px; }
   input[type="range"] { margin-bottom: 8px; }
   #generate { margin-top: 6px; }
   .privacy { margin-bottom: 0; }
-}
+}/* Light and dark mode */
+body { background: #e2e8f0; }
+.card { position: relative; }
+#theme { position: absolute; top: 16px; right: 16px; }
+body.dark { background: #020617; }
+.dark .card { background: #1e293b; color: #f1f5f9; color-scheme: dark; }
+.dark .subtitle, .dark .privacy { color: #cbd5e1; }
+.dark .result { background: #0f172a; }
+.dark #copy, .dark #theme { background: #334155; color: #f1f5f9; }
+.dark #message { color: #4ade80; }

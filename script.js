@@ -86,3 +86,16 @@ get("length").addEventListener("input", () => {
 Object.keys(SETS).forEach((name) => get(name).addEventListener("change", generate));
 
 generate();
+// Light and dark mode
+function setTheme(dark) {
+  document.body.classList.toggle("dark", dark);
+  get("theme").textContent = dark ? "☀️ Light" : "🌙 Dark";
+}
+
+get("theme").addEventListener("click", () => {
+  const dark = !document.body.classList.contains("dark");
+  setTheme(dark);
+  localStorage.setItem("limlo-theme", dark ? "dark" : "light");
+});
+
+setTheme(localStorage.getItem("limlo-theme") === "dark");
